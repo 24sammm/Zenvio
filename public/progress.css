@@ -1,0 +1,11 @@
+.eyebrow-line{display:none}
+.download-progress{margin-top:15px;padding:12px;border:1px solid #263650;border-radius:5px;background:#0d1525}
+.download-progress[hidden]{display:none}
+.progress-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;color:#c3cede;font-size:10px;font-weight:600}
+.progress-heading span:last-child{color:#83c4ff;font-variant-numeric:tabular-nums}
+.progress-track{position:relative;height:5px;margin-top:10px;overflow:hidden;border-radius:4px;background:#253149}
+.progress-fill{display:block;width:0;height:100%;border-radius:inherit;background:linear-gradient(90deg,#2586ff,#78c8ff);transition:width .25s ease}
+.progress-track.is-indeterminate .progress-fill{width:34%;animation:progress-travel 1.25s ease-in-out infinite}
+.progress-meta{margin-top:7px;color:#7786a0;font-size:9px;line-height:1.5}
+.download-progress.error .progress-fill{background:#dc7378}
+@keyframes progress-travel{0%{transform:translateX(-110%)}100%{transform:translateX(330%)}}

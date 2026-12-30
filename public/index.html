@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#0c1020" />
+  <title>Zenvio | YouTube downloader</title>
+  <meta name="description" content="Unduh video YouTube dengan pengalaman yang sederhana, bersih, dan tanpa iklan." />
+  <link rel="icon" type="image/png" href="/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+  <link rel="stylesheet" href="/progress.css" />
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand brand-image" href="/" aria-label="Zenvio home"><img src="/zenvio-wordmark.png" alt="Zenvio" /></a>
+    <nav><a class="nav-link" href="#features">Fitur</a><a class="nav-link" href="#how">Cara kerja</a><a class="nav-link" href="#brand">Tentang</a><a class="nav-cta" href="#downloader">Mulai unduh <span>↗</span></a></nav>
+  </header>
+  <main>
+    <section class="hero" id="downloader" aria-labelledby="hero-title">
+      <div class="eyebrow"><span class="eyebrow-line"></span> VIDEO, AUDIO, TANPA DISTRAKSI</div>
+      <h1 id="hero-title">Simpan yang penting.<br /><span>Lewati keramaiannya.</span></h1>
+      <p class="intro">Pengunduh YouTube yang langsung ke tujuan.<br class="desktop-only" /> Pilih format, tempel tautan, lalu simpan.</p>
+
+      <div class="download-card">
+        <label class="field-label" for="video-url">TEMPEL TAUTAN VIDEO</label>
+        <div class="url-field" id="url-field">
+          <svg class="link-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 13.5a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1.7 1.7m2.7 4a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1.7-1.7"/></svg>
+          <input id="video-url" type="url" placeholder="https://www.youtube.com/watch?v=..." autocomplete="url" />
+          <button class="paste-btn" id="paste-btn" type="button">Tempel</button>
+        </div>
+        <div class="options-row">
+          <div class="option-group"><label for="format">FORMAT</label><div class="select-wrap"><select id="format"><option value="mp4">Video · MP4</option><option value="mp3">Audio · MP3</option></select><svg viewBox="0 0 16 16"><path d="m4 6 4 4 4-4"/></svg></div></div>
+          <div class="option-group quality-group"><label for="quality">KUALITAS</label><div class="select-wrap"><select id="quality"><option value="best">Terbaik</option><option value="1080">1080p</option><option value="720">720p</option><option value="480">480p</option></select><svg viewBox="0 0 16 16"><path d="m4 6 4 4 4-4"/></svg></div></div>
+          <button class="download-btn" id="download-btn" type="button"><span>Unduh video</span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h12m-5-5 5 5-5 5"/></svg></button>
+        </div>
+        <div class="download-progress" id="download-progress" hidden>
+          <div class="progress-heading"><span id="progress-label">Menyiapkan unduhan</span><span id="progress-percent">0%</span></div>
+          <div class="progress-track" id="progress-track" role="progressbar" aria-label="Progres unduhan" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span class="progress-fill" id="progress-fill"></span></div>
+          <div class="progress-meta" id="progress-meta">Menghubungkan ke video...</div>
+        </div>
+        <div class="status" id="status" role="status" aria-live="polite"></div>
+        <div class="card-foot"><span><svg viewBox="0 0 16 16"><path d="M8 1.5 13 3v4c0 3.1-2.1 5.5-5 7-2.9-1.5-5-3.9-5-7V3l5-1.5Z"/><path d="m6 7.5 1.3 1.3L10 6"/></svg> Koneksi aman</span><span class="foot-sep"></span><span>File diproses langsung</span></div>
+      </div>
+
+      <div class="trust-row"><span class="trust-item"><b>01</b> Tanpa iklan</span><span class="trust-item"><b>02</b> Pilihan format jelas</span><span class="trust-item"><b>03</b> Langsung ke tujuan</span></div>
+    </section>
+    <section class="features-section" id="features" aria-labelledby="features-title">
+      <div class="features-heading"><div><div class="eyebrow"><span class="eyebrow-line"></span> DIBUAT UNTUK ALUR YANG JELAS</div><h2 id="features-title">Semua yang perlu.<br /><span>Tanpa tambahan yang mengganggu.</span></h2></div><p>Zenvio merapikan hal-hal kecil yang seharusnya memang sederhana.</p></div>
+      <div class="feature-grid">
+        <article class="feature-card feature-card-main"><span class="feature-number">01</span><span class="feature-icon icon-format">MP4<br />MP3</span><h3>Format sesuai tujuan</h3><p>Simpan video sebagai MP4 atau ambil audionya sebagai MP3. Pilih kualitas sebelum mulai.</p><a href="#format-guide">Lihat pilihan format <span>↗</span></a></article>
+        <article class="feature-card"><span class="feature-number">02</span><span class="feature-icon icon-quiet"><i></i><i></i><i></i></span><h3>Tanpa iklan</h3><p>Tidak ada jaringan iklan, pop-up, atau tombol jebakan di dalam pengalaman Zenvio.</p></article>
+        <article class="feature-card"><span class="feature-number">03</span><span class="feature-icon icon-lock"><svg viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3m-4 5v2"/></svg></span><h3>Proses transparan</h3><p>Status dan pesan error tampil langsung, jadi kamu tahu apa yang sedang terjadi.</p></article>
+      </div>
+    </section>
+    <section class="format-showcase" id="format-guide" aria-labelledby="format-title">
+      <div class="format-copy"><div class="eyebrow"><span class="eyebrow-line"></span> PILIH SESUAI KEBUTUHAN</div><h2 id="format-title">Satu tautan.<br /><span>Dua cara menyimpan.</span></h2><p>Butuh videonya atau hanya suaranya? Tentukan pilihan di sini, lalu Zenvio sesuaikan alurnya.</p><div class="format-tabs" role="tablist" aria-label="Pilihan format"><button class="format-tab is-active" type="button" role="tab" aria-selected="true" data-format="mp4">Video · MP4</button><button class="format-tab" type="button" role="tab" aria-selected="false" data-format="mp3">Audio · MP3</button></div><div class="format-description" id="format-description" aria-live="polite">Video dengan gambar dan suara, dengan pilihan kualitas hingga 1080p.</div></div>
+      <div class="format-visual" aria-hidden="true"><div class="preview-window"><div class="preview-top"><span></span><span></span><span></span><i>zenvio / output</i></div><div class="preview-screen"><div class="preview-orbit"></div><div class="preview-play"><svg viewBox="0 0 24 24"><path d="m9 6 9 6-9 6z"/></svg></div><span class="preview-caption">READY WHEN YOU ARE</span></div><div class="preview-bottom"><span id="preview-kind">VIDEO FILE</span><b id="preview-extension">.MP4</b><span id="preview-quality">Up to 1080p</span></div></div><div class="visual-note"><span>01</span> Format output yang terdefinisi sejak awal</div></div>
+    </section>
+    <section class="how-section" id="how"><div class="section-heading"><div class="eyebrow"><span class="eyebrow-line"></span> SESIMPLE ITU</div><h2>Tiga langkah.<br /><span>Selesai.</span></h2></div><div class="steps"><article class="step"><div class="step-top"><span>01</span><svg viewBox="0 0 24 24"><path d="M9 12.5a4 4 0 0 0 5.7 0l3-3A4 4 0 0 0 12 3.8l-1.7 1.7m3.7 6a4 4 0 0 0-5.7 0l-3 3A4 4 0 0 0 12 20.2l1.7-1.7"/></svg></div><h3>Salin tautan</h3><p>Ambil URL video dari YouTube, lalu tempel di kolom di atas.</p></article><article class="step"><div class="step-top"><span>02</span><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/><circle cx="9" cy="7" r="2"/><circle cx="15" cy="12" r="2"/></svg></div><h3>Pilih format</h3><p>Tentukan format video atau audio dan kualitas yang kamu butuhkan.</p></article><article class="step"><div class="step-top"><span>03</span><svg viewBox="0 0 24 24"><path d="M12 3v12m0 0 4-4m-4 4-4-4M5 17v4h14v-4"/></svg></div><h3>Simpan file</h3><p>Tekan unduh. File akan tersimpan langsung ke perangkatmu.</p></article></div></section>
+
+    <section class="brand-section" id="brand" aria-labelledby="brand-title">
+      <div class="brand-section-head"><div><div class="eyebrow"><span class="eyebrow-line"></span> BRAND FOUNDATION</div><h2 id="brand-title">Tentang <span>Zenvio.</span></h2></div><p>Identitas yang berangkat dari satu gagasan: alat digital seharusnya memudahkan, menjaga fokus, dan menghargai waktu.</p></div>
+      <div class="brand-grid">
+        <article class="brand-item"><span class="brand-index">01 / NAMA</span><h3>Zenvio</h3><p>Nama kreasi yang memadukan nuansa “zen” yang tenang dengan dunia video. Sebuah cara yang lebih ringan untuk menyimpan media.</p></article>
+        <article class="brand-item"><span class="brand-index">02 / MAKNA</span><h3>Jalur yang lebih tenang</h3><p>Zenvio menggambarkan pengalaman yang jernih dan terarah—dari menempel tautan sampai file tersimpan, tanpa gangguan yang tidak perlu.</p></article>
+        <article class="brand-item"><span class="brand-index">03 / FILOSOFI</span><h3>Teknologi yang memberi ruang</h3><p>Teknologi terbaik tidak meminta perhatian berlebih. Ia bekerja dengan jelas, menghormati pengguna, dan membiarkan hal penting tetap menjadi fokus.</p></article>
+        <article class="brand-item"><span class="brand-index">04 / TUJUAN</span><h3>Memangkas keramaian</h3><p>Zenvio dibangun sebagai tempat mengunduh yang bersih dan bebas iklan, supaya menyimpan video terasa sederhana dan lebih nyaman.</p></article>
+        <article class="brand-item"><span class="brand-index">05 / VISI</span><h3>Menjadi pilihan yang dipercaya</h3><p>Menjadi rumah bagi alat media yang sederhana, konsisten, dan terasa aman digunakan setiap hari.</p></article>
+        <article class="brand-item"><span class="brand-index">06 / MISI</span><h3>Jelas di setiap langkah</h3><p>Menyediakan alur yang ringkas, pilihan format yang mudah dipahami, serta pengalaman tanpa iklan, pop-up, dan kejutan.</p></article>
+        <article class="brand-item"><span class="brand-index">07 / NILAI</span><h3>Jernih. Hormat. Andal.</h3><p>Kejelasan dalam setiap pilihan, rasa hormat pada waktu dan privasi, hasil yang dapat diandalkan, serta desain yang tidak berlebihan.</p></article>
+        <article class="brand-item"><span class="brand-index">08 / POSISI</span><h3>Downloader yang lebih tenang</h3><p>Zenvio hadir sebagai downloader YouTube tanpa iklan dengan proses yang langsung dan pilihan format yang terang sejak awal.</p></article>
+      </div>
+    </section>
+
+    <section class="closing"><span class="closing-mark">z.</span><div><h2>Internet sudah cukup ramai.</h2><p>Hal sederhana seharusnya tetap sederhana.</p></div><a href="#hero-title" aria-label="Kembali ke atas">↑</a></section>
+  </main>
+  <footer><a class="brand footer-brand brand-image" href="/" aria-label="Zenvio home"><img src="/zenvio-wordmark.png" alt="Zenvio" /></a><span>Dibuat dengan niat baik dan lebih sedikit gangguan.</span><span class="copyright">© 2026 Zenvio</span></footer>
+  <script src="/app.js"></script>
+</body>
+</html>
