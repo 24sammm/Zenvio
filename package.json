@@ -1,0 +1,8 @@
+{
+  "name": "zenvio-downloader",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A clean, ad-free YouTube downloader interface",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}
